@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <!-- Set the page title -->
+    <title>Vfxby6rblem.com</title>
+
+    <!-- Set the charset we're using to UTF-8 -->
+    <meta charset="UTF-8" />
+
+    <!-- Set the screens default zoom / scale to 1 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Specifies the document mode for Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <link rel="stylesheet" href="style.css">
+
+
+    
+  </head>
+  
+  <body> 
+    <section class="hero-bg"></section>
+    
+    <main class="hero">
+  <h1>Welcome to my Portfolio!</h1>
+  <h3>Hi, I'm 6rblemchild - I love creating videos, VFX, and sound design.</h3>
+  <ul class="hero-nav">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <img src="LOGO.png" alt="6rblemvfxlogo" width="150">
+</main>
+
+<section class="portfolio">
+  <h2>My Work</h2>
+
+  <div class="project">
+    <img src="thumbnail.png" alt="screeny" height="200" width="350">
+    <h3>IDGAF - Gkkrazy<h3>
+    <p>Edited full-length music <a href="https://youtu.be/CsyAiC7kl0Q?si=a-a6elJCp42ECLD1" target="_blank">video</a> using Sony Vegas Pro. Added transitions, color grading, masking, pancrop, and advanced tools such as Twixtor & Sapphire to deliver industry standard visual effects.</p>
+  </div>
+
+  <div class="project">
+    <img src="Screenshot 2025-09-28 135333.png" alt="Crossroads thumbnail" width="200">
+    <h3>Crossroads Pop Up 2022</h3>
+    <b><p>I was invited to a local event and was given an old school camera to work with. Here is the <a href="https://www.youtube.com/watch?v=MpUULOaWnHU" target="_blank">video</a> 
+      I put together practicing my editing style!</p></b>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2 id="testimonials">Customer Testimonials</h2>
+  <p class="muted subtitle">Reviews From Client Work:</p>
+
+  <div class="testi-list" id="testilist">
+
+    <article class ="testi">
+      <div class="avatar">1.</div>
+      <div class="content">
+        <div class="user-info">
+            <strong>@wasgkhere</strong>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+        </div>
+        <p class="muted">"The shots were cinematic, and the edits went perfectly with the beat. He really made the vision come to life!"</p>
+      </div>
+    </article>
+
+    <article class ="testi">
+      <div class="avatar">2.</div>
+      <div class="content">
+        <div class="user-info">
+          <strong>@audswrk</strong>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+        </div>
+        <p class="muted">"We popped out to the crossroads event on preston in the heart of little italy.  I lent 6rblem my VHS camcorder
+          and let him go to work and he cooked up some mean visuals!"</p> 
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+        
+
+
+    </h1></div>
+    </div>
+    <section class="pricing">
+      <h2>Pricing Information</h2>
+      <p class="muted">Choose a package that fits your project needs. All packages include color grading and delivery of final files</p>
+
+<div class="price-card">
+        <h3>🎬 Social Kit - $150</h3>
+        <ul>
+          <li>3 x 30s social media cuts</li>
+          <li>3 high-resolution stills</li>
+          <li>Basic color grade</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <h3>📸 Standard - $300</h3>
+        <ul>
+          <li>Full edit (3-4 min)</li>
+          <li>5 social media cuts</li>
+          <li>1 revision included</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <h3>🚀 Premium - $550</h3>
+        <ul>
+          <li>Full edit (3-4 min)</li>
+          <li>8 social cuts + raw footage</li>
+          <li>2 revisions + rush delivery</li>
+        </ul>
+      </div>
+    </section>
+</section>
+
+
+</p>
+
+    <!--
+
+      LIST ANY CITATIONS HERE
+
+        * A
+        * B
+
+    -->
+
+    <!--
+
+      YOU HAVE TO MODIFY THE HTML TO BUILD YOUR AWESOME PAGE
+
+    -->
+
+
+
+
+
+
+    <script>
+      const heroBg = document.querySelector('.hero-bg');
+
+      window.addEventListener('scroll', () => {
+        const scrollY = window.scrollY;
+        const fadepoint = 100;
+        const newOpacity = Math.max(1 - scrollY / fadepoint, 0);
+        heroBg.style.opacity = newOpacity;
+      });
+    </script>
+  </body>
+</html>
+
+<section class="form-section">
+  <h2>Request a Project</h2>
+  <p class="muted">Fill out the form below to get started!</p>
+
+  <form action="/server-page-handling-form-data" method="post">
+    <ul>
+      <li>
+        <label for="fullname">Full Name *</label>
+        <input type="text" id="fullname" name="fullname" placeholder="John Doe" required />
+      </li>
+
+      <li>
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+      </li>
+
+      <li>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+1 (343 676-6767)" autocomplete="tel"
+               pattern="^\+?[0-9\s\-\(\)]*$" />
+      </li>
+
+      <li>
+        <label for="package"><strong>Choose a Package*</strong></label>
+        <select id="package" name="package" required autocomplete="off">
+          <option value="" disabled selected>Select a package</option>
+          <option value="basic">Social Kit - $150</option>
+          <option value="standard">Standard - $300</option>
+          <option value="premium">Premium - $550</option>
+        </select>
+      </li>
+
+      <li>
+        <label for="message">Project details *</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </li>
+
+      <li>
+        <button type="submit">Submit Request</button>
+      </li>
+    </ul>
+  </form>
+</section>
+
+
+<footer class="site-footer">
+  <p>&copy; 2025 <strong>Vfxby6rblem.com</strong> - All Rights Reserved.</p>
+  <p>Designed by 6rblemchild | <a href="mailto:sombehr@gmail.com"> Contact Me</a></p>
+  <div class="socials">
+    <a href="https://www.instagram.com/6rblemchild/"><img src="instagram.png" alt="Instagram logo" width="30"></a>
+    <a href=" "><img src="tiktok.png" alt="TikTok logo" width="30"></a>
+    <a href="https://www.youtube.com/@gguapsosa9"><img src="youtube.png" alt="YouTube logo" width="30">
+    </a>
+  </div>
+  <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+</footer>
